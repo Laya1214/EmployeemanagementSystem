@@ -61,3 +61,5 @@ java -cp out com.ems.Main
 ## Notes
 - Data is stored in an `ArrayList`, so it is available only while the program is running.
 - Restarting the program clears the employee records. File/database persistence can be added as a next step.
+
+#git practice
